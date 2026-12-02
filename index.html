@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10483f"><title>Media Pembelajaran Akuntansi Perusahaan Dagang</title>
+<style>
+:root{--green:#176b5b;--green2:#238875;--deep:#10483f;--lime:#d7ed78;--mint:#e5f4ed;--mint2:#f1f8f4;--ink:#18332d;--muted:#60766f;--line:#d7e7df;--bg:#f4f8f5;--white:#fff;--blue:#426f9c;--bluebg:#eaf1f8;--gold:#e9c85b}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;scroll-behavior:smooth}body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:15px;line-height:1.55}button{font:inherit}.view{display:none}.view.on{display:block}.wrap{max-width:760px;margin:0 auto;padding:20px 16px calc(34px + env(safe-area-inset-bottom,0px))}
+.top{background:var(--deep);color:#fff;padding:calc(13px + env(safe-area-inset-top,0px)) 16px}.top-in{max-width:760px;margin:0 auto;display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:14px;background:var(--lime);color:var(--deep);font-weight:900;font-size:17px;display:grid;place-items:center;flex-shrink:0}.top h1{margin:0;font-size:16px;line-height:1.25}.top p{margin:3px 0 0;font-size:11px;color:#dcefe8;letter-spacing:.35px}
+.hero{background:linear-gradient(135deg,#10483f 0%,#176b5b 62%,#238875 100%);color:#fff;border-radius:24px;padding:25px 22px;position:relative;overflow:hidden;box-shadow:0 12px 30px #10483f20}.hero:after{content:"";position:absolute;width:210px;height:210px;border:1px solid #ffffff20;border-radius:50%;right:-80px;top:-80px;box-shadow:0 0 0 25px #ffffff08,0 0 0 55px #ffffff06}.eyebrow{display:inline-flex;align-items:center;gap:7px;background:#ffffff18;border:1px solid #ffffff35;border-radius:99px;padding:6px 11px;font-size:10px;font-weight:800;letter-spacing:1px}.hero h1{font-size:clamp(25px,6vw,36px);line-height:1.12;margin:17px 0 5px;max-width:560px}.hero h2{color:var(--lime);font-size:19px;margin:0 0 13px}.hero p{color:#e8f5ef;font-size:13px;line-height:1.75;margin:0 0 12px;max-width:610px}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:19px;position:relative;z-index:1}.btn{border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:13px;padding:12px 16px;font-weight:750;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}.btn.primary{background:var(--lime);border-color:var(--lime);color:#203a2e}.btn.soft{background:#ffffff12;border-color:#ffffff55;color:#fff}.btn.block{width:100%}.btn.small{padding:8px 12px;font-size:13px}.btn:focus-visible,button:focus-visible{outline:3px solid #e9c85b;outline-offset:3px}
+.section{margin-top:24px}.section-head{margin-bottom:12px}.kicker{font-size:10px;font-weight:850;color:var(--green2);letter-spacing:1.2px;text-transform:uppercase}.section h2{font-size:20px;line-height:1.25;margin:4px 0 6px}.section-intro{font-size:13px;color:var(--muted);margin:0;line-height:1.65}.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:17px;box-shadow:0 5px 18px #243b7808}.about-grid{display:grid;grid-template-columns:1fr;gap:12px}.feature{display:flex;gap:12px;align-items:flex-start}.feature-icon{width:40px;height:40px;flex-shrink:0;border-radius:13px;background:var(--mint);color:var(--green);display:grid;place-items:center;font-size:19px}.feature b{display:block;font-size:14px;margin:1px 0 3px}.feature p{font-size:12px;color:var(--muted);margin:0;line-height:1.55}.goals{display:grid;grid-template-columns:1fr;gap:9px}.goal{display:flex;gap:10px;align-items:flex-start;background:var(--mint2);border:1px solid #e0eee6;border-radius:13px;padding:11px;font-size:12.5px}.num{width:24px;height:24px;flex-shrink:0;border-radius:8px;background:var(--green);color:#fff;display:grid;place-items:center;font-size:11px;font-weight:800}.topic-list{display:grid;gap:10px}.topic{display:flex;align-items:center;gap:13px;background:#fff;border:1px solid var(--line);border-radius:15px;padding:12px}.topic-no{width:43px;height:43px;border-radius:13px;background:var(--mint);color:var(--green);font-weight:900;display:grid;place-items:center;flex-shrink:0}.topic b{display:block;font-size:14px}.topic small{display:block;color:var(--muted);font-size:12px;line-height:1.5;margin-top:2px}.choices{display:grid;grid-template-columns:1fr;gap:12px}.choice{border:0;border-radius:18px;padding:19px;text-align:left;cursor:pointer;color:#fff;min-height:165px;box-shadow:0 8px 20px #243b7812}.choice.learn{background:linear-gradient(135deg,#6755b8,#8978d4)}.choice.practice{background:linear-gradient(135deg,#31549b,#5478c0)}.choice .choice-icon{font-size:25px;margin-bottom:9px}.choice h3{font-size:20px;margin:0 0 5px}.choice p{font-size:12px;line-height:1.55;color:#f3f2ff;margin:0 0 14px}.choice span{display:inline-block;background:#ffffff20;border:1px solid #ffffff50;border-radius:10px;padding:7px 11px;font-size:12px;font-weight:800}
+.notice{background:#f8f7e9;border:1px solid #eee7bd;color:#645b2b;border-radius:14px;padding:13px 15px;font-size:12px;line-height:1.6}.footer{margin-top:25px;text-align:center;color:var(--muted);font-size:11px;padding:14px 8px;border-top:1px solid var(--line)}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}.hint{font-size:12px;color:var(--muted);line-height:1.6}.sec{font-size:11px;font-weight:850;color:var(--green2);margin:17px 0 9px;letter-spacing:.7px}.lk{display:flex;justify-content:space-between;align-items:center;gap:9px;border:1px solid var(--line);border-radius:13px;padding:11px 12px;margin:0 0 8px;font-size:13px;background:#fff}.lk b{display:block}.lk small{color:var(--muted);display:block;font-size:11px;line-height:1.5;margin-top:2px}.opt{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px;margin:0 0 10px;cursor:pointer}.opt b{display:block;font-size:14px}.opt small{color:var(--muted);font-size:11px;line-height:1.5}.opt .arr{font-weight:850;color:var(--green2);white-space:nowrap;font-size:12px}
+.opt{transition:transform .15s ease,box-shadow .15s ease}
+.opt:active{transform:scale(.99)}
+
+.opt-guided-journal,.opt-guided-ledger{background:#176b5b;border-color:#10483f;color:#fff}
+.opt-independent-journal,.opt-independent-ledger{background:#315f91;border-color:#244b76;color:#fff}
+.opt-cycle{background:#c66a20;border-color:#a95313;color:#fff}
+.opt-assessment-journal,.opt-assessment-ledger{background:#8f2947;border-color:#702039;color:#fff}
+.opt b{color:#fff}.opt small{color:#f3f7f5}.opt .arr{color:#fff}
+.backrow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 14px}.backrow strong{font-size:14px}.subhero{background:var(--mint);border:1px solid var(--line);border-radius:16px;padding:15px;margin-bottom:14px}.subhero h2{margin:0 0 5px;font-size:20px}.subhero p{margin:0;color:var(--muted);font-size:12px;line-height:1.6}
+
+/* HALAMAN PENGANTAR BELAJAR */
+.learn-page{background:#f1f6f3;min-height:100vh}.learn-wrap{max-width:760px;margin:0 auto;padding:20px 16px 42px}.learn-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 22px}.learn-head .identity{display:none}.learn-card{background:#fff;border:1px solid #d8e2dd;border-radius:24px;padding:25px 22px;box-shadow:0 5px 20px #193b2c08}.learn-card h2{font-size:clamp(25px,6vw,34px);line-height:1.2;margin:8px 0 14px;color:#18332d}.learn-card .lead{font-size:16px;line-height:1.55;color:#68766f;margin:0 0 28px}.learn-label{font-size:14px;font-weight:850;color:#60766f;margin:0 0 12px}.learn-topic{border:1.5px solid #d8e2dd;border-radius:19px;padding:15px 17px;margin:0 0 12px;background:#fff}.learn-topic b{display:block;font-size:16px;line-height:1.3;color:#20342e}.learn-topic p{margin:2px 0 0;font-size:14px;line-height:1.4;color:#68766f}.learn-goal{background:#fff9e8;border:1.5px solid #eee1ae;color:#6b5b2d;border-radius:19px;padding:17px 19px;margin:22px 0 18px;font-size:15px;line-height:1.6}.learn-start{width:100%;background:#10483f;color:#fff;border:0;border-radius:17px;padding:17px;font-weight:850;font-size:17px;cursor:pointer}.learn-start:active{transform:scale(.99)}.learn-extra{margin-top:26px;display:none}.learn-extra.show{display:block}.learn-extra h3{font-size:20px;margin:0 0 12px}.learn-extra .learn-topic{background:#f8fbf9}
+
+@media(min-width:600px){.about-grid{grid-template-columns:1fr 1fr}.goals{grid-template-columns:1fr 1fr}.choices{grid-template-columns:1fr 1fr}.hero{padding:34px}.wrap{padding-top:26px}}
+</style></head><body>
+
+<!-- HALAMAN PEMBUKA -->
+<section id="vHome" class="view">
+ <header class="top"><div class="top-in"><div class="logo">LM</div><div><h1>MEDIA PEMBELAJARAN DIGITAL</h1><p>PROGRAM KEAHLIAN AKUNTANSI</p></div></div></header>
+ <main class="wrap">
+  <section class="hero">
+   <span class="eyebrow">✦ PEMBELAJARAN INTERAKTIF</span>
+   <h1>AKUNTANSI PERUSAHAAN DAGANG</h1><h2>UD Lestari Makmur</h2>
+   <p>Pelajari dan praktikkan proses akuntansi perusahaan dagang melalui materi, latihan, dan asesmen yang tersusun bertahap.</p>
+   <div class="hero-actions"><button class="btn primary" id="btnMulai">Mulai Pembelajaran <span>→</span></button></div>
+  </section>
+  <footer class="footer">MEDIA PEMBELAJARAN AKUNTANSI PERUSAHAAN DAGANG<br><b>UD LESTARI MAKMUR</b></footer>
+ </main>
+</section>
+
+<!-- PILIHAN MENU -->
+<section id="vChoose" class="view">
+ <header class="top"><div class="top-in"><div class="logo">LM</div><div><h1>Akuntansi Perusahaan Dagang</h1><p>UD Lestari Makmur · Pilih Menu</p></div></div></header>
+ <main class="wrap"><div class="backrow"><strong>Selamat datang!</strong><button class="btn small" id="btnBackHome">← Halaman Awal</button></div>
+  <div class="section-head"><div class="kicker">MENU UTAMA</div><h2>Mau mulai dari mana?</h2><p class="section-intro">Pilih salah satu menu berikut untuk melanjutkan kegiatan pembelajaran.</p></div>
+  <div class="choices">
+   <button class="choice learn" id="cardBelajar"><div class="choice-icon">📖</div><h3>Belajar</h3><p>Pelajari materi akuntansi perusahaan dagang secara bertahap, mulai dari jurnal, rekapitulasi, daftar saldo, hingga buku besar.</p><span>Masuk ke Belajar →</span></button>
+   <button class="choice practice" id="cardLatihan"><div class="choice-icon">✍️</div><h3>Latihan</h3><p>Asah pemahaman melalui latihan terbimbing, latihan mandiri, praktik siklus jurnal dan buku besar, serta asesmen.</p><span>Masuk ke Latihan →</span></button>
+  </div>
+  <div class="notice" style="margin-top:16px">Pilih menu sesuai kebutuhanmu. Halaman Belajar dan setiap jenis Latihan akan terbuka melalui tautan masing-masing. Login dilakukan pada halaman tujuan apabila diperlukan.</div>
+ </main>
+</section>
+
+<!-- PENGANTAR BELAJAR (dibuat ulang dari tampilan referensi) -->
+<section id="vBelajar" class="view learn-page">
+ <main class="learn-wrap">
+  <div class="learn-head"><div class="identity"><b></b></div><button class="btn" id="btnBackBelajar">← Kerangka</button></div>
+  <div class="learn-card">
+   <h2>Apa yang akan kamu pelajari?</h2>
+   <p class="lead">Pelajari alur akuntansi perusahaan dagang secara bertahap, mulai dari mencatat transaksi hingga memindahkan saldo ke buku besar.</p>
+   <div class="learn-label">ISI PEMBELAJARAN</div>
+   <div class="learn-topic"><b>1. Jurnal</b><p>Memahami dan mencatat transaksi perusahaan dagang ke jurnal.</p></div>
+   <div class="learn-topic"><b>2. Rekapitulasi</b><p>Mempelajari pengelompokan dan rekap data transaksi.</p></div>
+   <div class="learn-topic"><b>3. Daftar Saldo</b><p>Mengenal saldo akun dan memeriksa keseimbangan debit-kredit.</p></div>
+   <div class="learn-topic"><b>4. Buku Besar</b><p>Memahami pemindahan catatan jurnal ke akun-akun buku besar.</p></div>
+   <div class="learn-goal"><b>Tujuan:</b> memahami alur pencatatan akuntansi perusahaan dagang secara runtut dan saling berkaitan.</div>
+   <button class="learn-start" id="btnMulaiBelajar">Mulai Belajar →</button>
+   <div class="learn-extra" id="learnExtra"><h3>Isi Pembelajaran</h3>
+    <div class="learn-topic"><b>1. Jurnal</b><p>Materi pencatatan transaksi perusahaan dagang.</p></div>
+    <div class="learn-topic"><b>2. Rekapitulasi</b><p>Materi pengelompokan dan rekap data transaksi.</p></div>
+    <div class="learn-topic"><b>3. Daftar Saldo</b><p>Materi saldo akun dan keseimbangan debit-kredit.</p></div>
+    <div class="learn-topic"><b>4. Buku Besar</b><p>Materi pemindahan catatan jurnal ke akun buku besar.</p></div>
+    <p class="hint">Catatan: file sumber materi setiap tahap belum tersedia pada file yang kamu kirim. Bagian ini mempertahankan daftar topik yang terlihat pada referensi, bukan menggantikan materi lengkap.</p>
+   </div>
+  </div>
+ </main>
+</section>
+
+<!-- DAFTAR LATIHAN -->
+<section id="vLatihan" class="view">
+ <header class="top"><div class="top-in"><div class="logo">LM</div><div><h1>Pilihan Latihan</h1><p>Akuntansi Perusahaan Dagang</p></div></div></header>
+ <main class="wrap"><div class="backrow"><strong>Daftar Aktivitas</strong><button class="btn small" id="btnKerangkaLatihan">← Pilih Menu</button></div>
+  <div class="sec">LATIHAN TERBIMBING</div>
+  <button class="opt opt-guided-journal" data-go="terbimbing"><div><b>Latihan Terbimbing Jurnal</b><small>Latihan jurnal dengan bantuan dan pemeriksaan jawaban</small></div><span class="arr">Buka →</span></button>
+  <button class="opt opt-guided-ledger" data-go="bbterbimbing"><div><b>Latihan Terbimbing Buku Besar</b><small>Latihan Buku Besar dengan bantuan dan pemeriksaan jawaban</small></div><span class="arr">Buka →</span></button>
+  <div class="sec">LATIHAN MANDIRI</div>
+  <button class="opt opt-independent-journal" data-go="jurnal"><div><b>Latihan Mandiri Jurnal</b><small>Soal jurnal, rekapitulasi, dan daftar saldo</small></div><span class="arr">Buka →</span></button>
+  <button class="opt opt-independent-ledger" data-go="bbmandiri"><div><b>Latihan Mandiri Buku Besar</b><small>Latihan pemindahbukuan dan pencatatan akun buku besar</small></div><span class="arr">Buka →</span></button>
+  <div class="sec">ASESMEN</div>
+  <button class="opt opt-assessment-journal" data-go="asesmen"><div><b>Asesmen Jurnal dan Rekap</b><small>Dikerjakan sesuai jadwal dari guru</small></div><span class="arr">Buka →</span></button>
+  <button class="opt opt-assessment-ledger" data-go="asesmenbb"><div><b>Asesmen Buku Besar</b><small>Dikerjakan sesuai jadwal dari guru</small></div><span class="arr">Buka →</span></button>
+  <div class="sec">PRAKTIK SIKLUS</div>
+  <button class="opt opt-cycle" data-go="jbb"><div><b>Siklus Jurnal + Buku Besar</b><small>Praktik terpadu pencatatan jurnal, daftar saldo, dan pemindahbukuan ke buku besar</small></div><span class="arr">Buka →</span></button>
+ </main>
+</section>
+
+<!-- PENGANTAR SETIAP LATIHAN -->
+<section id="vSubIntro" class="view">
+ <header class="top"><div class="top-in"><div class="logo">LM</div><div><h1 id="subTitle">Pengantar</h1><p>Akuntansi Perusahaan Dagang</p></div></div></header>
+ <main class="wrap"><div class="backrow"><strong>Informasi Aktivitas</strong><button class="btn small" id="btnBackSub">← Daftar Latihan</button></div>
+  <div class="card"><div class="subhero"><h2 id="subHeading"></h2><p id="subDescription"></p></div><div class="notice" id="subNotice"></div><button class="btn primary block" id="btnStartSub" style="margin-top:14px">Mulai →</button></div>
+ </main>
+</section>
+
+<script>
+(function(){
+ const LINK={
+  belajar:"https://riansen-code.github.io/Belajar-jurnal-perusahaan-dagang/",
+  terbimbing:"https://riansen-code.github.io/Latihan-setelah-belajar-jurnal/",
+  bbterbimbing:"https://riansen-code.github.io/Latihan-Terbimbing-Buku-Besar/",
+  jurnal:"https://riansen-code.github.io/Latihan-Ats/",
+  jbb:"https://riansen-code.github.io/Latihan-jurnal---buku-besar/",
+  bbmandiri:"https://riansen-code.github.io/Latihan-mandiri-bukubesar/",
+  asesmen:"https://riansen-code.github.io/Ats-ganjil/",
+  asesmenbb:"https://riansen-code.github.io/Asesmen-buku-besar/"
+ };
+ const $=id=>document.getElementById(id);
+ const views=["vHome","vChoose","vBelajar","vLatihan","vSubIntro"];
+ function show(v){views.forEach(id=>$(id).classList.toggle("on",id===v));window.scrollTo({top:0,behavior:"instant"})}
+ function buka(k){if(LINK[k])location.href=LINK[k]}
+ $("btnMulai").onclick=()=>show("vChoose");
+ $("btnBackHome").onclick=()=>show("vHome");
+ $("cardBelajar").onclick=()=>show("vBelajar");
+ $("cardLatihan").onclick=()=>show("vLatihan");
+  $("btnBackBelajar").onclick=()=>show("vChoose");
+  $("btnMulaiBelajar").onclick=()=>buka("belajar");
+ 
+ 
+ $("btnKerangkaLatihan").onclick=()=>show("vChoose");
+ const SUBINFO={
+  terbimbing:{title:"Latihan Terbimbing Jurnal",desc:"Latihan yang dilengkapi bantuan dan pemeriksaan jawaban pada setiap soal. Kamu dapat mengerjakan soal, memeriksa jawaban, dan memahami ketepatan pencatatan transaksi secara bertahap.",notice:"Kerjakan soal satu per satu dan manfaatkan pemeriksaan jawaban untuk belajar dari hasilmu."},
+  bbterbimbing:{title:"Latihan Terbimbing Buku Besar",desc:"Latihan Buku Besar dengan paket soal, sumber saldo awal dan rekapitulasi jurnal, serta pemeriksaan jawaban secara bertahap.",notice:"Kerjakan akun Buku Besar secara bertahap. Periksa jawaban setiap akun sebelum melanjutkan ke akun berikutnya."},
+  jurnal:{title:"Latihan Mandiri Jurnal",desc:"Latihan untuk menguji kemampuanmu dalam menganalisis transaksi dan menyusun pencatatan jurnal secara mandiri, termasuk rekapitulasi dan daftar saldo.",notice:"Kerjakan secara mandiri. Pastikan transaksi dianalisis dengan benar sebelum mencatat jurnal."},
+  bbmandiri:{title:"Latihan Mandiri Buku Besar",desc:"Latihan untuk menguji kemampuanmu memindahkan dan mengelompokkan data ke dalam akun-akun buku besar secara mandiri.",notice:"Kerjakan secara mandiri dan teliti. Periksa kesesuaian tanggal, keterangan, referensi, serta posisi debit dan kredit pada setiap akun."},
+  jbb:{title:"Siklus Jurnal + Buku Besar",desc:"Praktik terpadu untuk menguji kemampuan mengolah transaksi, menyusun jurnal, membuat daftar saldo, serta memindahkan dan mengelompokkan data ke dalam buku besar.",notice:"Kerjakan seluruh tahapan secara runtut. Periksa ketepatan jurnal dan daftar saldo sebelum melanjutkan ke proses pemindahbukuan."},
+  asesmen:{title:"Asesmen Jurnal dan Rekap",desc:"Asesmen ini digunakan untuk mengukur pemahaman dan keterampilanmu dalam menganalisis transaksi perusahaan dagang, menyusun jurnal, serta membuat rekapitulasi pencatatan secara mandiri.",notice:"PETUNJUK PENGERJAAN: Kerjakan seluruh soal secara mandiri. Bacalah setiap transaksi dengan teliti. Periksa kembali jurnal dan rekap. Waktu maksimal pengerjaan adalah 60 menit. Pastikan jawaban dikumpulkan sebelum waktu berakhir."},
+  asesmenbb:{title:"Asesmen Buku Besar",desc:"Asesmen ini digunakan untuk mengukur pemahaman dan keterampilanmu dalam memindahkan serta mengelompokkan data ke dalam akun-akun buku besar.",notice:"PETUNJUK PENGERJAAN: Kerjakan seluruh soal secara mandiri dan teliti. Perhatikan tanggal, keterangan, referensi, serta posisi debit dan kredit. Periksa kembali jawaban sebelum dikumpulkan."}
+ };
+ let subTarget="";
+ function openSubIntro(k){const info=SUBINFO[k];if(!info)return;subTarget=k;$("subTitle").textContent="Pengantar Latihan";$("subHeading").textContent=info.title;$("subDescription").textContent=info.desc;$("subNotice").textContent=info.notice;$("btnStartSub").textContent=(k==="asesmen"||k==="asesmenbb")?"Mulai Asesmen →":k==="jbb"?"Mulai Praktik →":"Mulai Latihan →";show("vSubIntro")}
+ $("btnBackSub").onclick=()=>show("vLatihan");
+ $("btnStartSub").onclick=()=>buka(subTarget);
+ document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>openSubIntro(b.dataset.go));
+ show("vHome");
+})();
+</script>
+</body></html>
