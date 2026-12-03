@@ -25,6 +25,20 @@
 .learn-page{background:#f1f6f3;min-height:100vh}.learn-wrap{max-width:760px;margin:0 auto;padding:20px 16px 42px}.learn-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 22px}.learn-head .identity{display:none}.learn-card{background:#fff;border:1px solid #d8e2dd;border-radius:24px;padding:25px 22px;box-shadow:0 5px 20px #193b2c08}.learn-card h2{font-size:clamp(25px,6vw,34px);line-height:1.2;margin:8px 0 14px;color:#18332d}.learn-card .lead{font-size:16px;line-height:1.55;color:#68766f;margin:0 0 28px}.learn-label{font-size:14px;font-weight:850;color:#60766f;margin:0 0 12px}.learn-topic{border:1.5px solid #d8e2dd;border-radius:19px;padding:15px 17px;margin:0 0 12px;background:#fff}.learn-topic b{display:block;font-size:16px;line-height:1.3;color:#20342e}.learn-topic p{margin:2px 0 0;font-size:14px;line-height:1.4;color:#68766f}.learn-goal{background:#fff9e8;border:1.5px solid #eee1ae;color:#6b5b2d;border-radius:19px;padding:17px 19px;margin:22px 0 18px;font-size:15px;line-height:1.6}.learn-start{width:100%;background:#10483f;color:#fff;border:0;border-radius:17px;padding:17px;font-weight:850;font-size:17px;cursor:pointer}.learn-start:active{transform:scale(.99)}.learn-extra{margin-top:26px;display:none}.learn-extra.show{display:block}.learn-extra h3{font-size:20px;margin:0 0 12px}.learn-extra .learn-topic{background:#f8fbf9}
 
 @media(min-width:600px){.about-grid{grid-template-columns:1fr 1fr}.goals{grid-template-columns:1fr 1fr}.choices{grid-template-columns:1fr 1fr}.hero{padding:34px}.wrap{padding-top:26px}}
+
+.token-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:19px;box-shadow:0 5px 18px #243b7808}
+.token-input{width:100%;border:1.5px solid var(--line);border-radius:13px;padding:14px;font:inherit;font-size:18px;letter-spacing:2px;text-transform:uppercase;color:var(--ink);margin:8px 0 12px}
+.token-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.token-item{display:flex;align-items:center;justify-content:space-between;gap:6px;background:#f8fbf9;border:1px solid var(--line);border-radius:12px;padding:10px;font-size:13px}
+.token-item b{letter-spacing:.5px}.token-item small{font-size:10px;font-weight:800;color:var(--muted)}
+.token-item.active{border-color:var(--green2);background:var(--mint)}
+.token-item.active small{color:var(--green)}
+.token-meta{font-size:12px;color:var(--muted);margin-top:5px}
+.token-error{display:none;background:#fff0f0;color:#9b2c2c;border:1px solid #f1cccc;padding:10px 12px;border-radius:11px;font-size:12px;margin:8px 0}
+.token-error.show{display:block}
+.teacher-actions{display:grid;gap:10px;margin-top:14px}
+@media(max-width:390px){.token-grid{grid-template-columns:1fr}}
+
 </style></head><body>
 
 <!-- HALAMAN PEMBUKA -->
@@ -86,12 +100,15 @@
   <div class="sec">LATIHAN TERBIMBING</div>
   <button class="opt opt-guided-journal" data-go="terbimbing"><div><b>Latihan Terbimbing Jurnal</b><small>Latihan jurnal dengan bantuan dan pemeriksaan jawaban</small></div><span class="arr">Buka →</span></button>
   <button class="opt opt-guided-ledger" data-go="bbterbimbing"><div><b>Latihan Terbimbing Buku Besar</b><small>Latihan Buku Besar dengan bantuan dan pemeriksaan jawaban</small></div><span class="arr">Buka →</span></button>
+   <button class="opt opt-guided-ledger" data-go="ns-terbimbing"><div><b>Latihan Terbimbing Neraca Saldo</b><small>Latihan Neraca Saldo dengan bantuan dan pemeriksaan jawaban</small></div><span class="arr">Buka →</span></button>
   <div class="sec">LATIHAN MANDIRI</div>
   <button class="opt opt-independent-journal" data-go="jurnal"><div><b>Latihan Mandiri Jurnal</b><small>Soal jurnal, rekapitulasi, dan daftar saldo</small></div><span class="arr">Buka →</span></button>
   <button class="opt opt-independent-ledger" data-go="bbmandiri"><div><b>Latihan Mandiri Buku Besar</b><small>Latihan pemindahbukuan dan pencatatan akun buku besar</small></div><span class="arr">Buka →</span></button>
+   <button class="opt opt-independent-ledger" data-go="ns-mandiri"><div><b>Latihan Mandiri Neraca Saldo</b><small>Latihan penyusunan Neraca Saldo secara mandiri</small></div><span class="arr">Buka →</span></button>
   <div class="sec">ASESMEN</div>
   <button class="opt opt-assessment-journal" data-go="asesmen"><div><b>Asesmen Jurnal dan Rekap</b><small>Dikerjakan sesuai jadwal dari guru</small></div><span class="arr">Buka →</span></button>
   <button class="opt opt-assessment-ledger" data-go="asesmenbb"><div><b>Asesmen Buku Besar</b><small>Dikerjakan sesuai jadwal dari guru</small></div><span class="arr">Buka →</span></button>
+   <button class="opt opt-assessment-ledger" data-go="asesmen-ns"><div><b>Asesmen Neraca Saldo</b><small>Dikerjakan sesuai jadwal dari guru</small></div><span class="arr">Buka →</span></button>
   <div class="sec">PRAKTIK SIKLUS</div>
   <button class="opt opt-cycle" data-go="jbb"><div><b>Siklus Jurnal + Buku Besar</b><small>Praktik terpadu pencatatan jurnal, daftar saldo, dan pemindahbukuan ke buku besar</small></div><span class="arr">Buka →</span></button>
  </main>
@@ -105,6 +122,58 @@
  </main>
 </section>
 
+
+<!-- GERBANG TOKEN ASESMEN -->
+<section id="vToken" class="view">
+ <header class="top"><div class="top-in"><div class="logo">LM</div><div><h1>Akses Asesmen</h1><p>VERIFIKASI TOKEN</p></div></div></header>
+ <main class="wrap">
+  <div class="backrow"><strong id="tokenAssessmentName">Masukkan Token</strong><button class="btn small" id="btnBackToken">← Pengantar</button></div>
+  <div class="token-card">
+   <div class="kicker">TOKEN ASESMEN</div>
+   <h2 style="margin:5px 0 4px">Masukkan token aktif</h2>
+   <p class="hint">Gunakan token yang dibagikan guru. Token berganti otomatis pukul 02.00 dan 14.00 WIB.</p>
+   <input id="studentToken" class="token-input" maxlength="6" autocomplete="off" autocapitalize="characters" placeholder="6 HURUF" aria-label="Token asesmen">
+   <div id="tokenError" class="token-error"></div>
+   <button class="btn primary block" id="btnCheckToken">Lanjutkan →</button>
+   <button class="btn block" id="btnOpenTeacher" style="margin-top:10px">Menu Guru</button>
+  </div>
+ </main>
+</section>
+
+<!-- MENU GURU -->
+<section id="vTeacher" class="view">
+ <header class="top"><div class="top-in"><div class="logo">LM</div><div><h1>Menu Guru</h1><p>PENGELOLAAN TOKEN</p></div></div></header>
+ <main class="wrap">
+  <div class="backrow"><strong>Pengelolaan Akses</strong><button class="btn small" id="btnBackTeacher">← Kembali</button></div>
+  <div class="token-card" id="teacherLogin">
+   <h2 style="margin:0 0 6px">Masuk Menu Guru</h2>
+   <p class="hint">Masukkan kata sandi guru untuk membuka pengelolaan token.</p>
+   <input id="teacherPassword" class="token-input" type="password" maxlength="12" placeholder="Kata sandi guru" style="letter-spacing:1px">
+   <div id="teacherError" class="token-error"></div>
+   <button class="btn primary block" id="btnTeacherLogin">Masuk</button>
+  </div>
+  <div class="token-card" id="teacherPanel" style="display:none">
+   <div class="kicker">STATUS TOKEN</div>
+   <h2 style="margin:5px 0">100 Token</h2>
+   <p class="hint" id="activeTokenInfo"></p>
+   <div class="panel" style="padding:12px;margin-top:12px">
+    <b>Token aktif saat ini</b>
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px">
+     <strong id="activeTokenValue" style="font-size:22px;letter-spacing:2px"></strong>
+     <button class="btn small" id="btnCopyActive">Salin</button>
+    </div>
+   </div>
+   <div class="teacher-actions">
+    <button class="btn block" id="btnCopyAllTokens">Salin 100 Token</button>
+    <button class="btn primary block" id="btnSkipToken">Lewati Token untuk Siswa Ini</button>
+   </div>
+   <p class="hint" style="margin-top:10px">Lewati Token membuka asesmen pada perangkat ini tanpa memasukkan token. Guru perlu membuka Menu Guru dari perangkat siswa yang dibantu.</p>
+   <div class="sec">DAFTAR 100 TOKEN</div>
+   <div id="teacherTokenGrid" class="token-grid"></div>
+  </div>
+ </main>
+</section>
+
 <script>
 (function(){
  const LINK={
@@ -115,10 +184,13 @@
   jbb:"https://riansen-code.github.io/Latihan-jurnal---buku-besar/",
   bbmandiri:"https://riansen-code.github.io/Latihan-mandiri-bukubesar/",
   asesmen:"https://riansen-code.github.io/Ats-ganjil/",
-  asesmenbb:"https://riansen-code.github.io/Asesmen-buku-besar/"
+  asesmenbb:"https://riansen-code.github.io/Asesmen-buku-besar/",
+   "ns-terbimbing":"https://riansen-code.github.io/Latihan-Terbimbing-Neraca-Saldo/",
+   "ns-mandiri":"https://riansen-code.github.io/Latihan-mandiri-neraca-saldo/",
+   "asesmen-ns":"https://riansen-code.github.io/Asesmen-neraca-saldo/"
  };
  const $=id=>document.getElementById(id);
- const views=["vHome","vChoose","vBelajar","vLatihan","vSubIntro"];
+ const views=["vHome","vChoose","vBelajar","vLatihan","vSubIntro","vToken","vTeacher"];
  function show(v){views.forEach(id=>$(id).classList.toggle("on",id===v));window.scrollTo({top:0,behavior:"instant"})}
  function buka(k){if(LINK[k])location.href=LINK[k]}
  $("btnMulai").onclick=()=>show("vChoose");
@@ -133,16 +205,78 @@
  const SUBINFO={
   terbimbing:{title:"Latihan Terbimbing Jurnal",desc:"Latihan yang dilengkapi bantuan dan pemeriksaan jawaban pada setiap soal. Kamu dapat mengerjakan soal, memeriksa jawaban, dan memahami ketepatan pencatatan transaksi secara bertahap.",notice:"Kerjakan soal satu per satu dan manfaatkan pemeriksaan jawaban untuk belajar dari hasilmu."},
   bbterbimbing:{title:"Latihan Terbimbing Buku Besar",desc:"Latihan Buku Besar dengan paket soal, sumber saldo awal dan rekapitulasi jurnal, serta pemeriksaan jawaban secara bertahap.",notice:"Kerjakan akun Buku Besar secara bertahap. Periksa jawaban setiap akun sebelum melanjutkan ke akun berikutnya."},
+  "ns-terbimbing":{title:"Latihan Terbimbing Neraca Saldo",desc:"Latihan Neraca Saldo dengan bantuan dan pemeriksaan jawaban untuk membimbingmu menyusun saldo akun secara tepat.",notice:"Kerjakan latihan secara bertahap dan manfaatkan pemeriksaan jawaban untuk memahami ketepatan penyusunan Neraca Saldo."},
   jurnal:{title:"Latihan Mandiri Jurnal",desc:"Latihan untuk menguji kemampuanmu dalam menganalisis transaksi dan menyusun pencatatan jurnal secara mandiri, termasuk rekapitulasi dan daftar saldo.",notice:"Kerjakan secara mandiri. Pastikan transaksi dianalisis dengan benar sebelum mencatat jurnal."},
   bbmandiri:{title:"Latihan Mandiri Buku Besar",desc:"Latihan untuk menguji kemampuanmu memindahkan dan mengelompokkan data ke dalam akun-akun buku besar secara mandiri.",notice:"Kerjakan secara mandiri dan teliti. Periksa kesesuaian tanggal, keterangan, referensi, serta posisi debit dan kredit pada setiap akun."},
+  "ns-mandiri":{title:"Latihan Mandiri Neraca Saldo",desc:"Latihan untuk menguji kemampuanmu menyusun Neraca Saldo berdasarkan saldo akun secara mandiri.",notice:"Kerjakan secara mandiri dan teliti. Pastikan setiap saldo akun ditempatkan pada kolom debit atau kredit yang tepat."},
   jbb:{title:"Siklus Jurnal + Buku Besar",desc:"Praktik terpadu untuk menguji kemampuan mengolah transaksi, menyusun jurnal, membuat daftar saldo, serta memindahkan dan mengelompokkan data ke dalam buku besar.",notice:"Kerjakan seluruh tahapan secara runtut. Periksa ketepatan jurnal dan daftar saldo sebelum melanjutkan ke proses pemindahbukuan."},
   asesmen:{title:"Asesmen Jurnal dan Rekap",desc:"Asesmen ini digunakan untuk mengukur pemahaman dan keterampilanmu dalam menganalisis transaksi perusahaan dagang, menyusun jurnal, serta membuat rekapitulasi pencatatan secara mandiri.",notice:"PETUNJUK PENGERJAAN: Kerjakan seluruh soal secara mandiri. Bacalah setiap transaksi dengan teliti. Periksa kembali jurnal dan rekap. Waktu maksimal pengerjaan adalah 60 menit. Pastikan jawaban dikumpulkan sebelum waktu berakhir."},
+  "asesmen-ns":{title:"Asesmen Neraca Saldo",desc:"Asesmen ini digunakan untuk mengukur pemahaman dan keterampilanmu dalam menyusun Neraca Saldo berdasarkan saldo akun.",notice:"PETUNJUK PENGERJAAN: Kerjakan seluruh soal secara mandiri dan teliti. Perhatikan nama akun serta posisi saldo debit dan kredit. Periksa kembali keseimbangan Neraca Saldo sebelum dikumpulkan."},
   asesmenbb:{title:"Asesmen Buku Besar",desc:"Asesmen ini digunakan untuk mengukur pemahaman dan keterampilanmu dalam memindahkan serta mengelompokkan data ke dalam akun-akun buku besar.",notice:"PETUNJUK PENGERJAAN: Kerjakan seluruh soal secara mandiri dan teliti. Perhatikan tanggal, keterangan, referensi, serta posisi debit dan kredit. Periksa kembali jawaban sebelum dikumpulkan."}
  };
  let subTarget="";
- function openSubIntro(k){const info=SUBINFO[k];if(!info)return;subTarget=k;$("subTitle").textContent="Pengantar Latihan";$("subHeading").textContent=info.title;$("subDescription").textContent=info.desc;$("subNotice").textContent=info.notice;$("btnStartSub").textContent=(k==="asesmen"||k==="asesmenbb")?"Mulai Asesmen →":k==="jbb"?"Mulai Praktik →":"Mulai Latihan →";show("vSubIntro")}
+ function openSubIntro(k){const info=SUBINFO[k];if(!info)return;subTarget=k;$("subTitle").textContent="Pengantar Latihan";$("subHeading").textContent=info.title;$("subDescription").textContent=info.desc;$("subNotice").textContent=info.notice;$("btnStartSub").textContent=(k==="asesmen"||k==="asesmenbb"||k==="asesmen-ns")?"Mulai Asesmen →":k==="jbb"?"Mulai Praktik →":"Mulai Latihan →";show("vSubIntro")}
  $("btnBackSub").onclick=()=>show("vLatihan");
- $("btnStartSub").onclick=()=>buka(subTarget);
+ 
+  const isAssessment=k=>["asesmen","asesmenbb","asesmen-ns"].includes(k);
+  function openTokenGate(){
+   $("tokenAssessmentName").textContent=SUBINFO[subTarget]?.title||"Asesmen";
+   $("studentToken").value="";$("tokenError").classList.remove("show");
+   show("vToken");
+  }
+  $("btnStartSub").onclick=()=>isAssessment(subTarget)?openTokenGate():buka(subTarget);
+  $("btnBackToken").onclick=()=>show("vSubIntro");
+  $("btnBackTeacher").onclick=()=>show("vToken");
+  const tokenCodes = ["RQNNHH", "IQLGLY", "KGCVII", "ESFPDK", "WYARFQ", "DTQDBN", "MYZASD", "QKQMKO", "WKAYLN", "DETVPF", "MFJJHE", "IMCPUB", "JUZYHW", "BOHATP", "NIETER", "SKBTII", "IKCWAN", "HJGMFT", "DVCVUU", "RONBEK", "KRRAKM", "JHYKXW", "WPVDDQ", "HBPRBZ", "BDJGMA", "CNOGKC", "AMCPHT", "VEPDNG", "HAKBBM", "YCPERN", "FMNTMW", "XZPXGO", "AQRTMV", "GOTZZT", "SDPQZP", "UZNKWQ", "FOWYBR", "EKWGDC", "CYMWQZ", "XYBDRM", "HZJLZL", "MYYLJA", "LJWXYE", "IWSBDS", "OKRNWE", "VHDJTV", "VQWDWJ", "LVVXYN", "FUJYMV", "XFHHXC", "FWLEVX", "UBGOAG", "KJPYFD", "WPECKV", "XLZGMH", "ONXBGB", "BEGWZR", "SLRZCM", "HCCMKL", "ZWCDTY", "DNMHLI", "SRBGFF", "GUSIQH", "XOPFXQ", "HQQIMD", "DKIOIS", "LUAFJA", "PUQFPS", "COOGNI", "HLDYOY", "INZQLH", "ZPAGCN", "UPBFVH", "QETUWE", "ZWHJCR", "OYUPAA", "VIXUEU", "AQWGJW", "LCNNED", "HLBYSP", "SGMTWL", "NZCNNH", "WUKMEZ", "SJMIHL", "UTRDJQ", "AXFQVK", "MFCALM", "OQQCOX", "DMRUIH", "KVBSOV", "ATMUKM", "RXSDQT", "QPAIZK", "EBKWPD", "PKEBEB", "CXWQJI", "BXOMZG", "AOAOKB", "ERTTXR", "MIAZSB"];
+  function jakartaParts(){
+   const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Jakarta",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hourCycle:"h23"}).formatToParts(new Date());
+   const o={};parts.forEach(p=>o[p.type]=p.value);return o;
+  }
+  function tokenPeriod(){
+   const p=jakartaParts();let day=Date.UTC(+p.year,+p.month-1,+p.day)/86400000;
+   const hour=+p.hour;let slot;
+   if(hour<2)slot=(day-1)*2+1;else slot=day*2+(hour>=14?1:0);
+   const activeIndex=((slot%100)+100)%100;
+   let startHour=hour<2?14:(hour>=14?14:2);
+   let endHour=startHour===2?14:2;
+   let label=startHour===2?"02.00–13.59 WIB":"14.00–01.59 WIB";
+   return {slot,activeIndex,token:tokenCodes[activeIndex],label};
+  }
+  function renderTeacherTokens(){
+   const p=tokenPeriod();
+   $("activeTokenValue").textContent=p.token;
+   $("activeTokenInfo").textContent="Token aktif: "+p.label+". Hanya satu token dari 100 yang aktif pada periode ini.";
+   $("teacherTokenGrid").innerHTML=tokenCodes.map((t,i)=>'<div class="token-item '+(i===p.activeIndex?'active':'')+'"><b>'+t+'</b><small>'+(i===p.activeIndex?'AKTIF':'TIDAK AKTIF')+'</small></div>').join("");
+  }
+  function showTokenError(msg){$("tokenError").textContent=msg;$("tokenError").classList.add("show");}
+  function passAssessment(){
+   const p=tokenPeriod(), key="lm_token_binding_"+p.slot, bound=localStorage.getItem(key);
+   if(bound && bound!==subTarget){showTokenError("Token periode ini sudah terikat pada asesmen lain di perangkat ini. Hubungi guru.");return;}
+   localStorage.setItem(key,subTarget);
+   buka(subTarget);
+  }
+  $("btnCheckToken").onclick=()=>{
+   const entered=$("studentToken").value.trim().toUpperCase(), p=tokenPeriod();
+   if(entered!==p.token){showTokenError("Token tidak sesuai atau sudah tidak aktif. Periksa kembali token dari guru.");return;}
+   passAssessment();
+  };
+  $("studentToken").addEventListener("keydown",e=>{if(e.key==="Enter")$("btnCheckToken").click();});
+  $("btnOpenTeacher").onclick=()=>{
+   $("teacherLogin").style.display="block";$("teacherPanel").style.display="none";
+   $("teacherPassword").value="";$("teacherError").classList.remove("show");show("vTeacher");
+  };
+  $("btnTeacherLogin").onclick=()=>{
+   if($("teacherPassword").value==="087371"){
+    $("teacherLogin").style.display="none";$("teacherPanel").style.display="block";renderTeacherTokens();
+   }else{$("teacherError").textContent="Kata sandi guru salah.";$("teacherError").classList.add("show");}
+  };
+  $("btnCopyActive").onclick=()=>navigator.clipboard?.writeText(tokenPeriod().token);
+  $("btnCopyAllTokens").onclick=()=>navigator.clipboard?.writeText(tokenCodes.map((t,i)=>`${i+1}. ${t}${i===tokenPeriod().activeIndex?" (AKTIF)":""}`).join("\\n"));
+  $("btnSkipToken").onclick=()=>{
+   if(!confirm("Lewati token untuk siswa ini dan lanjutkan ke "+(SUBINFO[subTarget]?.title||"asesmen")+" pada perangkat ini?"))return;
+   buka(subTarget);
+  };
+
  document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>openSubIntro(b.dataset.go));
  show("vHome");
 })();
