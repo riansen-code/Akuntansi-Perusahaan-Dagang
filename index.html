@@ -28,16 +28,12 @@
 
 .token-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:19px;box-shadow:0 5px 18px #243b7808}
 .token-input{width:100%;border:1.5px solid var(--line);border-radius:13px;padding:14px;font:inherit;font-size:18px;letter-spacing:2px;text-transform:uppercase;color:var(--ink);margin:8px 0 12px}
-.token-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
-.token-item{display:flex;align-items:center;justify-content:space-between;gap:6px;background:#f8fbf9;border:1px solid var(--line);border-radius:12px;padding:10px;font-size:13px}
 .token-item b{letter-spacing:.5px}.token-item small{font-size:10px;font-weight:800;color:var(--muted)}
-.token-item.active{border-color:var(--green2);background:var(--mint)}
-.token-item.active small{color:var(--green)}
 .token-meta{font-size:12px;color:var(--muted);margin-top:5px}
 .token-error{display:none;background:#fff0f0;color:#9b2c2c;border:1px solid #f1cccc;padding:10px 12px;border-radius:11px;font-size:12px;margin:8px 0}
 .token-error.show{display:block}
 .teacher-actions{display:grid;gap:10px;margin-top:14px}
-@media(max-width:390px){.token-grid{grid-template-columns:1fr}}
+@media(max-width:390px){}
 
 </style></head><body>
 
@@ -164,12 +160,9 @@
     </div>
    </div>
    <div class="teacher-actions">
-    <button class="btn block" id="btnCopyAllTokens">Salin 100 Token</button>
     <button class="btn primary block" id="btnSkipToken">Lewati Token untuk Siswa Ini</button>
    </div>
    <p class="hint" style="margin-top:10px">Lewati Token membuka asesmen pada perangkat ini tanpa memasukkan token. Guru perlu membuka Menu Guru dari perangkat siswa yang dibantu.</p>
-   <div class="sec">DAFTAR 100 TOKEN</div>
-   <div id="teacherTokenGrid" class="token-grid"></div>
   </div>
  </main>
 </section>
@@ -242,12 +235,6 @@
    let label=startHour===2?"02.00–13.59 WIB":"14.00–01.59 WIB";
    return {slot,activeIndex,token:tokenCodes[activeIndex],label};
   }
-  function renderTeacherTokens(){
-   const p=tokenPeriod();
-   $("activeTokenValue").textContent=p.token;
-   $("activeTokenInfo").textContent="Token aktif: "+p.label+". Hanya satu token dari 100 yang aktif pada periode ini.";
-   $("teacherTokenGrid").innerHTML=tokenCodes.map((t,i)=>'<div class="token-item '+(i===p.activeIndex?'active':'')+'"><b>'+t+'</b><small>'+(i===p.activeIndex?'AKTIF':'TIDAK AKTIF')+'</small></div>').join("");
-  }
   function showTokenError(msg){$("tokenError").textContent=msg;$("tokenError").classList.add("show");}
   function passAssessment(){
    const p=tokenPeriod(), key="lm_token_binding_"+p.slot, bound=localStorage.getItem(key);
@@ -267,11 +254,12 @@
   };
   $("btnTeacherLogin").onclick=()=>{
    if($("teacherPassword").value==="087371"){
-    $("teacherLogin").style.display="none";$("teacherPanel").style.display="block";renderTeacherTokens();
+    $("teacherLogin").style.display="none";$("teacherPanel").style.display="block";const p=tokenPeriod();
+    $("activeTokenValue").textContent=p.token;
+    $("activeTokenInfo").textContent="Token aktif: "+p.label+". Hanya satu token dari 100 yang aktif pada periode ini.";
    }else{$("teacherError").textContent="Kata sandi guru salah.";$("teacherError").classList.add("show");}
   };
   $("btnCopyActive").onclick=()=>navigator.clipboard?.writeText(tokenPeriod().token);
-  $("btnCopyAllTokens").onclick=()=>navigator.clipboard?.writeText(tokenCodes.map((t,i)=>`${i+1}. ${t}${i===tokenPeriod().activeIndex?" (AKTIF)":""}`).join("\\n"));
   $("btnSkipToken").onclick=()=>{
    if(!confirm("Lewati token untuk siswa ini dan lanjutkan ke "+(SUBINFO[subTarget]?.title||"asesmen")+" pada perangkat ini?"))return;
    buka(subTarget);
